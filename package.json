@@ -8,7 +8,7 @@
     "run": "npm run build && npm run start"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "^7.1.0",
     "baileys": "github:whiskeysockets/baileys",
     "chalk": "^4.1.2",
     "express": "^5.2.1",
